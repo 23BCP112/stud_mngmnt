@@ -1,0 +1,16 @@
+[
+    {
+        "id": "101",
+        "name": "Subodh Kushwaha",
+        "age": "23",
+        "course": "CSE",
+        "marks": 72.0
+    },
+    {
+        "id": "23BCP112",
+        "name": "Subodh",
+        "age": "12",
+        "course": "CSE",
+        "marks": 20.0
+    }
+]
